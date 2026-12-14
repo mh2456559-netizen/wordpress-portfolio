@@ -11,3 +11,6 @@ Hello, I'm Mohamed Hany. I design websites using WordPress and create digital co
 ## Live Website
 
 [Visit the website](https://westerndeserthotel.com/wordpress/)
+## Website Preview
+
+![Website homepage](download%20%283%29.jpg)
